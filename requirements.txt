@@ -1,0 +1,11 @@
+# Data Processing
+pandas
+sqlalchemy
+psycopg2-binary
+
+# Visualization & UI
+streamlit
+plotly
+
+# Infrastructure
+# (Note: Docker and Docker Compose must be installed on the system)
