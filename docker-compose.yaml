@@ -1,0 +1,19 @@
+version: '3.8'
+services:
+  postgres_db:
+    image: postgres:13
+    container_name: postgres_db
+    environment:
+      - POSTGRES_USER=airflow
+      - POSTGRES_PASSWORD=airflow
+      - POSTGRES_DB=postgres
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+  # Since we are focusing on the Dashboard, we only need Postgres right now.
+  # We can run the Python ETL script directly from VS Code!
+
+volumes:
+  postgres_data:
